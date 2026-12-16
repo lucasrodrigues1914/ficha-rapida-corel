@@ -1,5 +1,5 @@
 {
-  "versao": "1.0.0",
+  "versao": "1.3.0",
   "url_download": "https://github.com/lucasrodrigues1914/ficha-rapida-corel/releases/latest/download/FichaRapida.exe",
-  "novidades": "Versão inicial"
+  "novidades": "Redimensionamento proporcional sem bordas laterais e ajuste do botão fechar"
 }
